@@ -2,7 +2,7 @@
 
 > 在编码智能体中检查、编辑、OCR 与交付 PDF。保留原件，逐页核对顺序、几何与可搜索文本。
 
-**版本**：0.1.0-dev.20261109.4 · **许可证**：Apache-2.0 · **技能**：20 个 · **MCP 服务**：1 个
+**版本**：0.2.4-dev.20261227.1 · **许可证**：Apache-2.0 · **技能**：20 个 · **MCP 服务**：1 个
 
 [English](README.en.md) · [安装](#安装) · [快速开始](#快速开始) · [项目结构](#项目结构)
 
@@ -101,8 +101,8 @@ skills/pdfcraft-*  ──►  skills/pdfcraft-harness
 ### 从市场安装
 
 ```bash
-codex plugin marketplace add partme-ai/full-aigc-plugins
-codex plugin add pdfcraft@full-aigc-plugins
+codex plugin marketplace add partme-ai/full-work-plugins
+codex plugin add pdfcraft@full-work-plugins
 ```
 
 安装后重启宿主，在新任务中先做只读检查：
@@ -228,3 +228,7 @@ pdfcraft-plugin/
 ## 许可证
 
 Apache-2.0，见 [LICENSE](LICENSE)。
+
+## 本地插件包
+
+当前源码版 `0.2.4-dev.20261227.1` 对齐 [ZCode 0.2.4](https://github.com/zai-org/zcode-plugins/tree/35fbf90512809331040e83ea07952b183cb78f8a/external_plugins/pdfcraft)，提交与目录记录在 `zcode.lock.json`。Codex、ZCode、Kimi、Claude Code、Antigravity、Cursor、CodeBuddy、TRAE、Gemini CLI 和 DeepSeek Harness 共用本仓技能。市场安装命令获取已发布版，验证本次改动时请加载本地包。

@@ -8,6 +8,10 @@
 
 系统 SHALL 以 portable manifest 为规范来源，按明确目标宿主生成必要兼容清单并校验组件、身份与版本映射；首个验收目标为当前 Codex 环境，其他宿主保持 NOT_RUN 直到专项通过。
 
+#### Scenario: ZCode 来源版本与多宿主分发
+- **WHEN** 根据 ZCode 已提交的市场条目更新插件
+- **THEN** 源码包 SHALL 记录上游提交、路径及原始版本，独立开发版在 Codex、ZCode、Kimi、Antigravity、Claude 和其他本地适配器中保持同一身份。各入口复用相同的技能和校验过的 MCP 启动器。宿主实测、运行包版本与公开发布分别核验，不改写旧验收结果。
+
 #### Scenario: 兼容清单漂移
 - **WHEN** portable 与某宿主兼容清单身份或组件不一致
 - **THEN** 打包校验失败，不能手改生成文件掩盖漂移。
