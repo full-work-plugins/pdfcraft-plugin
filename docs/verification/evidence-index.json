@@ -1,10 +1,10 @@
 {
   "protocol": "pdfcraft.evidence/1",
   "date": "2026-12-27",
-  "version": "0.2.4-dev.20261227.2",
+  "version": "0.2.4-dev.20261227.3",
   "sourceSha256": {
     "skills/pdfcraft-cli/SKILL.md": "7a8afafd0b11b1db043b5ff117e7d6a3537faff251cf47188a8ab52fb210217e",
-    "skills/pdfcraft-cli/agents/openai.yaml": "21d5468b5bbce6096d09d7fc5367564354531f7bcf5ad6587b2331f1c86affce",
+    "skills/pdfcraft-cli/agents/openai.yaml": "f6114e6317dd09683d8444b82db817b9b303c74eae4ea5dff97713904d17cb5b",
     "skills/pdfcraft-cli/examples/correction.json": "78f6b155ff8b5866b2aa2c0add074dd8b05127a9da86cac06b460f44160e810e",
     "skills/pdfcraft-cli/examples/diagnosis.json": "6dfe460f3523b6a40ff8fab55a180cc16f56a3f0ffbfe2f0dfc2f7a280bbfa07",
     "skills/pdfcraft-cli/examples/handover.json": "39b3171f498bca84a2e4c026fc0d3dbec01cc92c0e8d603b8623bdf10744517a",
@@ -24,7 +24,7 @@
     "skills/pdfcraft-cli/scripts/runtime.lock.json": "7db3b75e565e2a4da83118875e1ada8652913f670c401b4f60173af3f1547462",
     "skills/pdfcraft-cli/scripts/verification.py": "38f262ca89fa7c8bc85a9ee382323fa07a898abccc08e63f950d14ad26ae8d54",
     "skills/pdfcraft-cli-automation/SKILL.md": "f3f47b87a77bc7696b4e9594e291eeaf037fedb15005dac1d3f06a7ea9380355",
-    "skills/pdfcraft-cli-automation/agents/openai.yaml": "407a59c51b9f25b4d0ece47ad23f7fe8a31055ffac4da3565ac2171378e2a3da",
+    "skills/pdfcraft-cli-automation/agents/openai.yaml": "bb6f436448c3727176ede36a658632ad43f882412476dcc194f03169cfe360f4",
     "skills/pdfcraft-cli-automation/examples/correction.json": "f46ac1fea0ef89ae72a0224fcda771c9e71759142936af9b9d87b226491065c1",
     "skills/pdfcraft-cli-automation/examples/diagnosis.json": "490122bbb584c43577d3ae8c6ce457dee90d1ccfe8183b5bb460d70a64eaccc5",
     "skills/pdfcraft-cli-automation/examples/handover.json": "d67c477a11bf3be5019b00f1c4f71f3c65d85e4c1ab251f6de70e62a3eaf2e91",
@@ -44,7 +44,7 @@
     "skills/pdfcraft-cli-automation/scripts/runtime.lock.json": "7db3b75e565e2a4da83118875e1ada8652913f670c401b4f60173af3f1547462",
     "skills/pdfcraft-cli-automation/scripts/verification.py": "38f262ca89fa7c8bc85a9ee382323fa07a898abccc08e63f950d14ad26ae8d54",
     "skills/pdfcraft-cli-inspect/SKILL.md": "ca1085f419c671f3dd6bb5bd19b77609c84d2ec4f71521c3292cbfdf46ccaadb",
-    "skills/pdfcraft-cli-inspect/agents/openai.yaml": "60390b0af914c236dcc5e9dee051eb033522326479674dcf1d069299d1be7683",
+    "skills/pdfcraft-cli-inspect/agents/openai.yaml": "572442da2b56427606b34b6b8ac797d6c8928c623ca687547370c828de57cb3f",
     "skills/pdfcraft-cli-inspect/examples/correction.json": "dd5fd71c4335fd0e31cb94149fe9eb9f49f67978d5daac58aff06653bd2c758d",
     "skills/pdfcraft-cli-inspect/examples/diagnosis.json": "0d2b272aa56c9e1e540aa4e9c1f6fb075600d5c28473d06162279e149bad1214",
     "skills/pdfcraft-cli-inspect/examples/handover.json": "9bc1ac8b6b91e035550b30098b7f5d498e8b97a2e865d91dd2b316bb4c2edf4b",
@@ -64,7 +64,7 @@
     "skills/pdfcraft-cli-inspect/scripts/runtime.lock.json": "7db3b75e565e2a4da83118875e1ada8652913f670c401b4f60173af3f1547462",
     "skills/pdfcraft-cli-inspect/scripts/verification.py": "38f262ca89fa7c8bc85a9ee382323fa07a898abccc08e63f950d14ad26ae8d54",
     "skills/pdfcraft-cli-pages/SKILL.md": "2bfedf1577f3942d9d43c045d1c9aed93162b9e9c66436d48f7a776c7b8190ae",
-    "skills/pdfcraft-cli-pages/agents/openai.yaml": "c2a2e5b3fb6343b438b18eec9135a16874b62e19c3c2da7735b78909e4262c81",
+    "skills/pdfcraft-cli-pages/agents/openai.yaml": "6717cfd5d0f27a7fdcc6592df8d85373809c8152fd070044f50d631257373aa2",
     "skills/pdfcraft-cli-pages/examples/correction.json": "8317432827d4dd1bad333a8bcaf54c31bd63c55dad5268066706fb776639eb05",
     "skills/pdfcraft-cli-pages/examples/diagnosis.json": "34ac18e30b1e11f5a47ee126ed46cda7af68b48b5554cdf0fc26be5cf2a16d35",
     "skills/pdfcraft-cli-pages/examples/handover.json": "8a5647a73faa31071ac842c183b0d02e5018d9e9f85624163bebf970e78ad8a1",
@@ -84,7 +84,7 @@
     "skills/pdfcraft-cli-pages/scripts/runtime.lock.json": "7db3b75e565e2a4da83118875e1ada8652913f670c401b4f60173af3f1547462",
     "skills/pdfcraft-cli-pages/scripts/verification.py": "38f262ca89fa7c8bc85a9ee382323fa07a898abccc08e63f950d14ad26ae8d54",
     "skills/pdfcraft-cli-setup/SKILL.md": "34908724822bcc3f632d029d953751532584f526e539ca975565101c05d234b2",
-    "skills/pdfcraft-cli-setup/agents/openai.yaml": "bc9334173b743cfb9b25e6fe6eaef4ef57e54c8aa42c474237294be5b1dc7d86",
+    "skills/pdfcraft-cli-setup/agents/openai.yaml": "038b0522b4be1d1a4e3bf1d37a8f93383bc30eeb8f0636783dff01137099ff44",
     "skills/pdfcraft-cli-setup/examples/correction.json": "75ff6b6b4b06e5a78a1ee7fc223f9aaa6c6c73fd4c5d03ed4673601891be89d8",
     "skills/pdfcraft-cli-setup/examples/diagnosis.json": "34f3d12d830589521c9552777f28973b4316b37f7b72ed3c1851a5080cbbe59e",
     "skills/pdfcraft-cli-setup/examples/handover.json": "838861e970396b515ce4afd40b3a6bb3bd1fe16281ed1e2c0c37c3c8f2e9cbdb",
@@ -140,7 +140,7 @@
     "skills/pdfcraft-fill-pdf-forms/scripts/form_request.py": "b7de07891afa1daba63c3ea0c5791a7af0f94d7182954bdbea9328b7af2eafc9",
     "skills/pdfcraft-fill-pdf-forms/tests/test_form_request.py": "7b120e36b39fed8cf08451abb6af52446fd922a7c8ef804277cc8de9a7bc79e6",
     "skills/pdfcraft-harness/SKILL.md": "7c0358d63ae98834dc28d38790df8583dfbc73f61616ad3783ba136ba90c4c9a",
-    "skills/pdfcraft-harness/agents/openai.yaml": "465bef9ade5f9355da70ae5c78e6387648a7489ef60961402b3f61e2ef34df34",
+    "skills/pdfcraft-harness/agents/openai.yaml": "c27cc75808a0b0a40581920be472b467d6ce5ae46d5b6a0b1276b7a86fe72d9c",
     "skills/pdfcraft-harness/examples/correction.json": "caefa58296fe7cded82525fc55a81fc3e224ef4886412a148e317e3d03c3e703",
     "skills/pdfcraft-harness/examples/diagnosis.json": "36c1dccddbeca4e56cd1abeffe942e11f4f88bf74253d30a002eb00509e89875",
     "skills/pdfcraft-harness/examples/handover.json": "e7e91b53a9f48479cf5f4fda66ed56d8f601327aeb78ac8a8f6d393356d003ef",
@@ -311,11 +311,12 @@
     "tests/test_editor_evidence.py": "a3f2d4b8952507550bfef9ac2b0eb09b61a371d9716d8536a18ad83d01aaff3b",
     "tests/test_handoff_delegate.py": "0bd1e88a5698e0c9fb21175f9d0f26ee952b57bbff2ce071c49019e559a22c55",
     "tests/test_harness.py": "5cd6e40a26c9a275a9248d1f085a688a784da63f3efb07dcedad21eabae51415",
+    "tests/test_host_routing.py": "c423366bf4ff72e0727000a9d27a5283af6ad22149cd1de3274684e93d4d4233",
     "tests/test_provenance.py": "7c019370ad2ec2526566fb5b0ca0ef002d1c91a1c117997a02337d837027b6e7",
     "tests/test_snapshot.py": "d5d62d45b30c52da989b90efd7408744df3c7a552951940af2d455d42b9ee192",
     "tests/test_source_identity.py": "1f6303716981fb2dadea869a053b491d64d91c2469eff6c37d0d14ea599ead1d",
     "tests/test_update_and_manifest.py": "3c1d3910e9b45a6b5379eb664baa1a565ce94f92a424d2d3a1ca34eaa253d67e",
-    "upstream/skill-suite.json": "c1b4d4ad0733c584cc5f1184b32fb6cd3a692518601140e4cdbd4ef61f7a260f",
+    "upstream/skill-suite.json": "eb40d1024fc533be925d65eda994878b3a7b02d41ddbf52f9f316b6f94b2f3b6",
     "ui/runtime/LICENSE-UPSTREAM": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "ui/runtime/NOTICE.md": "1484c37b549525ae71c6dc9811c8550b0b784868b4035b89b9a41e218b699959",
     "ui/runtime/assets.mjs": "18512384825d9b312dd99acb7186a49f03a98c03f758d69d46e02c28392a5e63",
@@ -339,22 +340,22 @@
     "ui/tests/loading-notice.test.mjs": "8b5d846fb565732269eabd87f05732a71670d7175f612bab69f1e993b28bf5f8",
     "ui/tests/zcode-bootstrap-resources.test.mjs": "384358a2e7ab373297a01ef63f0544b89f582811230f14aeb4303734aa979f55",
     "ui/tests/zcode-parity.test.mjs": "e2c8b707410306c4ff8b2d324ecf56892e0fc11cc45c50d0a926d60d94371a67",
-    "plugin.json": "68d7228c4778063c79a6ba7eb2af24b2ed442f5470d787e00f3a96401f68334e",
-    "candidate-source.json": "18c39d34a937b90a93e3ccf429e48779d7173f83efb6c2e590fe879220c02542",
-    ".codex-plugin/plugin.json": "65738d180cd12dc3f1965087a0aede21f18079f079326183ae4b81b7d47e86fd",
+    "plugin.json": "121d071bb4e9639a64f90490f761baf91bdb20507f48d62f0d67bfc4e1e74766",
+    "candidate-source.json": "266cf50cb98be3cfea344e87b01e0285f76a4cdcd8e33107be68c2b142942bcf",
+    ".codex-plugin/plugin.json": "fd0d3d93f917f8be5450ef7e898b700325e7d63803d5862063944e16bd104553",
     "ui/adapter.mjs": "9c30a438b78914d2256f1ca68ae76336306a57e0b923b31556a8ee3e530c2513",
     "ui/package-editor.mjs": "71facc909e121a2ee0a8c06655110cb4f871a8fab0a3fa08de1e7ed6333c8128",
-    "ui/runtime.lock.json": "5ce7d032ab9dbbf70fd135edb18ebe2f300932861df633587434d6b00cc5a522",
+    "ui/runtime.lock.json": "7f6e5f3c22fde724be57c1c636f3e5db8e344a866b33084b3efe6a7ba39ac252",
     "ui/catalog.lock.json": "f66c56ab90ea99366e7dc531f9e8fae8767049384cee3d6154f1abc5d1f0b5b7",
     "ui/editor.lock.json": "5cd3038030edbc9928fe783080e09434433563b5aa04c609971611e519e14594"
   },
   "evidenceSha256": {
-    "docs/verification/history/evidence-index-20261227.1.json": "3e39ae161bc904aebb5454496940d7ba0c2acad6d06d7d002546503f0cd7c181"
+    "docs/verification/history/evidence-index-20261227.2.json": "504877e6d33a1a46fc6ce5042846ec6c50cb9d33fa8c03097387b33e8fa44d22"
   },
   "layers": {
     "localTests": {
       "status": "PASS",
-      "count": 21
+      "count": 22
     },
     "editorTests": {
       "status": "PASS",
@@ -368,7 +369,7 @@
     "publication": "DEVELOPMENT_RELEASE_PENDING"
   },
   "historicalEvidence": {
-    "path": "docs/verification/history/evidence-index-20261227.1.json",
+    "path": "docs/verification/history/evidence-index-20261227.2.json",
     "scope": "上一版原始索引，不将其运行结果绑定到当前版本。"
   },
   "specificationState": "ACTIVE_NOT_SYNCED_NOT_ARCHIVED"

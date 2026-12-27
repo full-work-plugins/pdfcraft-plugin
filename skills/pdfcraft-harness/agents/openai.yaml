@@ -3,4 +3,4 @@ interface:
   short_description: "Route PDF tasks and reconcile execution receipts"
   default_prompt: "Use $pdfcraft-harness to route this PDF task and review its receipts."
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

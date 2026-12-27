@@ -4,13 +4,13 @@
     "sourceStatus": "published-release",
     "sourceProject": "pdfcraft-skills",
     "sourceRepository": "https://github.com/full-aigc-skills/pdfcraft-skills",
-    "sourceVersion": "0.1.0-dev.7",
-    "releaseTag": "v0.1.0-dev.7",
-    "sourceCommit": "fd45aff793b9ad7dbeace807d63be3c835246094",
-    "sourceSuiteSha256": "c1b4d4ad0733c584cc5f1184b32fb6cd3a692518601140e4cdbd4ef61f7a260f",
+    "sourceVersion": "0.1.0-dev.8",
+    "releaseTag": "v0.1.0-dev.8",
+    "sourceCommit": "3e94ae9933d1b8ab0734d362c62b81b78783f0c1",
+    "sourceSuiteSha256": "eb40d1024fc533be925d65eda994878b3a7b02d41ddbf52f9f316b6f94b2f3b6",
     "skillFileSha256": {
       "pdfcraft-cli/SKILL.md": "7a8afafd0b11b1db043b5ff117e7d6a3537faff251cf47188a8ab52fb210217e",
-      "pdfcraft-cli/agents/openai.yaml": "21d5468b5bbce6096d09d7fc5367564354531f7bcf5ad6587b2331f1c86affce",
+      "pdfcraft-cli/agents/openai.yaml": "f6114e6317dd09683d8444b82db817b9b303c74eae4ea5dff97713904d17cb5b",
       "pdfcraft-cli/examples/correction.json": "78f6b155ff8b5866b2aa2c0add074dd8b05127a9da86cac06b460f44160e810e",
       "pdfcraft-cli/examples/diagnosis.json": "6dfe460f3523b6a40ff8fab55a180cc16f56a3f0ffbfe2f0dfc2f7a280bbfa07",
       "pdfcraft-cli/examples/handover.json": "39b3171f498bca84a2e4c026fc0d3dbec01cc92c0e8d603b8623bdf10744517a",
@@ -30,7 +30,7 @@
       "pdfcraft-cli/scripts/runtime.lock.json": "7db3b75e565e2a4da83118875e1ada8652913f670c401b4f60173af3f1547462",
       "pdfcraft-cli/scripts/verification.py": "38f262ca89fa7c8bc85a9ee382323fa07a898abccc08e63f950d14ad26ae8d54",
       "pdfcraft-cli-automation/SKILL.md": "f3f47b87a77bc7696b4e9594e291eeaf037fedb15005dac1d3f06a7ea9380355",
-      "pdfcraft-cli-automation/agents/openai.yaml": "407a59c51b9f25b4d0ece47ad23f7fe8a31055ffac4da3565ac2171378e2a3da",
+      "pdfcraft-cli-automation/agents/openai.yaml": "bb6f436448c3727176ede36a658632ad43f882412476dcc194f03169cfe360f4",
       "pdfcraft-cli-automation/examples/correction.json": "f46ac1fea0ef89ae72a0224fcda771c9e71759142936af9b9d87b226491065c1",
       "pdfcraft-cli-automation/examples/diagnosis.json": "490122bbb584c43577d3ae8c6ce457dee90d1ccfe8183b5bb460d70a64eaccc5",
       "pdfcraft-cli-automation/examples/handover.json": "d67c477a11bf3be5019b00f1c4f71f3c65d85e4c1ab251f6de70e62a3eaf2e91",
@@ -50,7 +50,7 @@
       "pdfcraft-cli-automation/scripts/runtime.lock.json": "7db3b75e565e2a4da83118875e1ada8652913f670c401b4f60173af3f1547462",
       "pdfcraft-cli-automation/scripts/verification.py": "38f262ca89fa7c8bc85a9ee382323fa07a898abccc08e63f950d14ad26ae8d54",
       "pdfcraft-cli-inspect/SKILL.md": "ca1085f419c671f3dd6bb5bd19b77609c84d2ec4f71521c3292cbfdf46ccaadb",
-      "pdfcraft-cli-inspect/agents/openai.yaml": "60390b0af914c236dcc5e9dee051eb033522326479674dcf1d069299d1be7683",
+      "pdfcraft-cli-inspect/agents/openai.yaml": "572442da2b56427606b34b6b8ac797d6c8928c623ca687547370c828de57cb3f",
       "pdfcraft-cli-inspect/examples/correction.json": "dd5fd71c4335fd0e31cb94149fe9eb9f49f67978d5daac58aff06653bd2c758d",
       "pdfcraft-cli-inspect/examples/diagnosis.json": "0d2b272aa56c9e1e540aa4e9c1f6fb075600d5c28473d06162279e149bad1214",
       "pdfcraft-cli-inspect/examples/handover.json": "9bc1ac8b6b91e035550b30098b7f5d498e8b97a2e865d91dd2b316bb4c2edf4b",
@@ -70,7 +70,7 @@
       "pdfcraft-cli-inspect/scripts/runtime.lock.json": "7db3b75e565e2a4da83118875e1ada8652913f670c401b4f60173af3f1547462",
       "pdfcraft-cli-inspect/scripts/verification.py": "38f262ca89fa7c8bc85a9ee382323fa07a898abccc08e63f950d14ad26ae8d54",
       "pdfcraft-cli-pages/SKILL.md": "2bfedf1577f3942d9d43c045d1c9aed93162b9e9c66436d48f7a776c7b8190ae",
-      "pdfcraft-cli-pages/agents/openai.yaml": "c2a2e5b3fb6343b438b18eec9135a16874b62e19c3c2da7735b78909e4262c81",
+      "pdfcraft-cli-pages/agents/openai.yaml": "6717cfd5d0f27a7fdcc6592df8d85373809c8152fd070044f50d631257373aa2",
       "pdfcraft-cli-pages/examples/correction.json": "8317432827d4dd1bad333a8bcaf54c31bd63c55dad5268066706fb776639eb05",
       "pdfcraft-cli-pages/examples/diagnosis.json": "34ac18e30b1e11f5a47ee126ed46cda7af68b48b5554cdf0fc26be5cf2a16d35",
       "pdfcraft-cli-pages/examples/handover.json": "8a5647a73faa31071ac842c183b0d02e5018d9e9f85624163bebf970e78ad8a1",
@@ -90,7 +90,7 @@
       "pdfcraft-cli-pages/scripts/runtime.lock.json": "7db3b75e565e2a4da83118875e1ada8652913f670c401b4f60173af3f1547462",
       "pdfcraft-cli-pages/scripts/verification.py": "38f262ca89fa7c8bc85a9ee382323fa07a898abccc08e63f950d14ad26ae8d54",
       "pdfcraft-cli-setup/SKILL.md": "34908724822bcc3f632d029d953751532584f526e539ca975565101c05d234b2",
-      "pdfcraft-cli-setup/agents/openai.yaml": "bc9334173b743cfb9b25e6fe6eaef4ef57e54c8aa42c474237294be5b1dc7d86",
+      "pdfcraft-cli-setup/agents/openai.yaml": "038b0522b4be1d1a4e3bf1d37a8f93383bc30eeb8f0636783dff01137099ff44",
       "pdfcraft-cli-setup/examples/correction.json": "75ff6b6b4b06e5a78a1ee7fc223f9aaa6c6c73fd4c5d03ed4673601891be89d8",
       "pdfcraft-cli-setup/examples/diagnosis.json": "34f3d12d830589521c9552777f28973b4316b37f7b72ed3c1851a5080cbbe59e",
       "pdfcraft-cli-setup/examples/handover.json": "838861e970396b515ce4afd40b3a6bb3bd1fe16281ed1e2c0c37c3c8f2e9cbdb",
@@ -131,5 +131,5 @@
       "pdfcraft-use/scripts/verification.py": "38f262ca89fa7c8bc85a9ee382323fa07a898abccc08e63f950d14ad26ae8d54"
     }
   },
-  "pluginVersion": "0.2.4-dev.20261227.2"
+  "pluginVersion": "0.2.4-dev.20261227.3"
 }
