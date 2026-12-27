@@ -2,7 +2,7 @@
 
 > Inspect, edit, OCR, and deliver PDFs from a coding agent. Keep the original, then verify page order, geometry, and searchable text.
 
-**Version**: 0.2.4-dev.20261228.1 · **License**: Apache-2.0 · **Skills**: 20 · **MCP server**: 1
+**Version**: 0.2.4-dev.20261228.2 · **License**: Apache-2.0 · **Skills**: 20 · **MCP server**: 1
 
 [简体中文](README.md) · [Install](#installation) · [Quick start](#quick-start) · [Project layout](#project-layout)
 
@@ -231,4 +231,4 @@ Apache-2.0. See [LICENSE](LICENSE).
 
 ## Local plugin package
 
-Version `0.2.4-dev.20261228.1` tracks [ZCode 0.2.4](https://github.com/zai-org/zcode-plugins/tree/35fbf90512809331040e83ea07952b183cb78f8a/external_plugins/pdfcraft). See `zcode.lock.json` for the source revision. Codex, ZCode, Kimi, Claude Code, Antigravity, Cursor, CodeBuddy, TRAE, Gemini CLI and DeepSeek Harness use the same skills. Test the local package separately from the published marketplace version.
+Version `0.2.4-dev.20261228.2` tracks [ZCode 0.2.4](https://github.com/zai-org/zcode-plugins/tree/35fbf90512809331040e83ea07952b183cb78f8a/external_plugins/pdfcraft). See `zcode.lock.json` for the source revision. Codex, ZCode, Kimi, Claude Code, Antigravity, Cursor, CodeBuddy, TRAE, Gemini CLI and DeepSeek Harness use the same skills. Test the local package separately from the published marketplace version.
