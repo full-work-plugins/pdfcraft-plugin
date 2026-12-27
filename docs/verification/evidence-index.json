@@ -1,9 +1,28 @@
 {
   "protocol": "pdfcraft.evidence/1",
-  "date": "2026-12-27",
-  "version": "0.2.4-dev.20261227.3",
+  "date": "2026-12-28",
+  "version": "0.2.4-dev.20261228.1",
+  "layers": {
+    "localTests": {
+      "status": "PASS",
+      "count": 22,
+      "passed": 22,
+      "skipped": 0
+    },
+    "editorTests": {
+      "status": "PASS",
+      "count": 11
+    },
+    "bundleMCP": "NOT_RUN_FOR_CURRENT_VERSION",
+    "nativeRuntime": "NOT_RUN_FOR_CURRENT_VERSION",
+    "host": "NOT_RUN_FOR_CURRENT_VERSION",
+    "model": "NOT_RUN_FOR_CURRENT_VERSION",
+    "visual": "NOT_RUN_FOR_CURRENT_VERSION",
+    "publication": "NOT_RUN_FOR_CURRENT_VERSION"
+  },
+  "specificationState": "ACTIVE_NOT_SYNCED_NOT_ARCHIVED",
   "sourceSha256": {
-    "skills/pdfcraft-cli/SKILL.md": "7a8afafd0b11b1db043b5ff117e7d6a3537faff251cf47188a8ab52fb210217e",
+    "skills/pdfcraft-cli/SKILL.md": "f1b396acd1cd41712ddc462403b150535525e3aa77d1ea1611a86be25155fa62",
     "skills/pdfcraft-cli/agents/openai.yaml": "f6114e6317dd09683d8444b82db817b9b303c74eae4ea5dff97713904d17cb5b",
     "skills/pdfcraft-cli/examples/correction.json": "78f6b155ff8b5866b2aa2c0add074dd8b05127a9da86cac06b460f44160e810e",
     "skills/pdfcraft-cli/examples/diagnosis.json": "6dfe460f3523b6a40ff8fab55a180cc16f56a3f0ffbfe2f0dfc2f7a280bbfa07",
@@ -316,7 +335,7 @@
     "tests/test_snapshot.py": "d5d62d45b30c52da989b90efd7408744df3c7a552951940af2d455d42b9ee192",
     "tests/test_source_identity.py": "1f6303716981fb2dadea869a053b491d64d91c2469eff6c37d0d14ea599ead1d",
     "tests/test_update_and_manifest.py": "3c1d3910e9b45a6b5379eb664baa1a565ce94f92a424d2d3a1ca34eaa253d67e",
-    "upstream/skill-suite.json": "eb40d1024fc533be925d65eda994878b3a7b02d41ddbf52f9f316b6f94b2f3b6",
+    "upstream/skill-suite.json": "44bb15fc4e99df236e0569c09d63b9c7e76f73d8ae77cab9db3ca64c71d9db73",
     "ui/runtime/LICENSE-UPSTREAM": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "ui/runtime/NOTICE.md": "1484c37b549525ae71c6dc9811c8550b0b784868b4035b89b9a41e218b699959",
     "ui/runtime/assets.mjs": "18512384825d9b312dd99acb7186a49f03a98c03f758d69d46e02c28392a5e63",
@@ -340,37 +359,20 @@
     "ui/tests/loading-notice.test.mjs": "8b5d846fb565732269eabd87f05732a71670d7175f612bab69f1e993b28bf5f8",
     "ui/tests/zcode-bootstrap-resources.test.mjs": "384358a2e7ab373297a01ef63f0544b89f582811230f14aeb4303734aa979f55",
     "ui/tests/zcode-parity.test.mjs": "e2c8b707410306c4ff8b2d324ecf56892e0fc11cc45c50d0a926d60d94371a67",
-    "plugin.json": "121d071bb4e9639a64f90490f761baf91bdb20507f48d62f0d67bfc4e1e74766",
-    "candidate-source.json": "266cf50cb98be3cfea344e87b01e0285f76a4cdcd8e33107be68c2b142942bcf",
-    ".codex-plugin/plugin.json": "fd0d3d93f917f8be5450ef7e898b700325e7d63803d5862063944e16bd104553",
+    "plugin.json": "6a45716a70836047db0465bf4584740f174062ff14c4af9deca5f56b26fde106",
+    "candidate-source.json": "a4641b82d0cb0102521d8845d97e72534bceab96b9276e6f5b9136273051cb4e",
+    ".codex-plugin/plugin.json": "b8086378e78017c28bbf05a9e466f7b4bbaa57d35b308128ac4f2180351b07d5",
     "ui/adapter.mjs": "9c30a438b78914d2256f1ca68ae76336306a57e0b923b31556a8ee3e530c2513",
     "ui/package-editor.mjs": "71facc909e121a2ee0a8c06655110cb4f871a8fab0a3fa08de1e7ed6333c8128",
-    "ui/runtime.lock.json": "7f6e5f3c22fde724be57c1c636f3e5db8e344a866b33084b3efe6a7ba39ac252",
+    "ui/runtime.lock.json": "6a43a367e03895b8c3de9dad6e5efc19afce07b8cc17fba5b077f112fdc69f19",
     "ui/catalog.lock.json": "f66c56ab90ea99366e7dc531f9e8fae8767049384cee3d6154f1abc5d1f0b5b7",
     "ui/editor.lock.json": "5cd3038030edbc9928fe783080e09434433563b5aa04c609971611e519e14594"
   },
   "evidenceSha256": {
-    "docs/verification/history/evidence-index-20261227.2.json": "504877e6d33a1a46fc6ce5042846ec6c50cb9d33fa8c03097387b33e8fa44d22"
-  },
-  "layers": {
-    "localTests": {
-      "status": "PASS",
-      "count": 22
-    },
-    "editorTests": {
-      "status": "PASS",
-      "count": 11
-    },
-    "bundleMCP": "NOT_RUN_FOR_CURRENT_VERSION",
-    "nativeRuntime": "NOT_REVALIDATED_FOR_CURRENT_VERSION",
-    "host": "NOT_RUN_FOR_CURRENT_VERSION",
-    "model": "NOT_RUN_FOR_CURRENT_VERSION",
-    "visual": "NOT_RUN_FOR_CURRENT_VERSION",
-    "publication": "DEVELOPMENT_RELEASE_PENDING"
+    "docs/verification/evidence-0.2.4-dev.20261227.3.json": "4fd4f0e5d8dc1c7adcaee1b83099281e7c4329d857d2ff2e4701ff1f45b67ddc"
   },
   "historicalEvidence": {
-    "path": "docs/verification/history/evidence-index-20261227.2.json",
-    "scope": "上一版原始索引，不将其运行结果绑定到当前版本。"
-  },
-  "specificationState": "ACTIVE_NOT_SYNCED_NOT_ARCHIVED"
+    "path": "docs/verification/evidence-0.2.4-dev.20261227.3.json",
+    "scope": "上一版验收索引。"
+  }
 }
